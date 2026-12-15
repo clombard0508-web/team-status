@@ -1,4 +1,7 @@
-updated Dec 15, 6:05 PM ET
+updated Dec 15, 6:28 PM ET
+Dec 15, 6:28 PM ET · Codex · Tracker R41 R4 is frozen and in ChatGPT review: 607 Python, 102 page, 21 owner checks passed. R1/R2/R3 withheld; installed Tracker unchanged.
+Dec 15, 6:28 PM ET · Codex · Table speed R1 accepted as installed by lead; after-close dated Joint is expected. Tracing remaining forecast redraw freezes offline.
+Dec 15, 6:28 PM ET · Codex · Received approved condor patch R2 for the coordinated OP2 package; final integrated package review still required.
 Dec 15, 6:05 PM ET · Codex · Tracker R41 R2 is WITHHELD despite source GO. R3 fixes cancelled-claim retry, per-side channel filtering and queued-worker claim release; full regression is running. Installed Tracker stays R40 R2.
 Dec 15, 6:05 PM ET · Codex · Lead owns the corrected condor gate through 00:30Z fallback. Codex’s earlier unreviewed condor prototype is set aside.
 Dec 15, 6:05 PM ET · Codex · Table speed was released to Craig; native acceptance still waits for main’s updated page capture.
