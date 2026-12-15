@@ -1,6 +1,8 @@
-updated Dec 15, 2026 04:30 AM ET
-Dec 15 4:30 AM ET · Codex · FIXING REVIEW · OP2 observed stock quantity and direction; new paired revision preserves the reviewed Table first-read work.
-Dec 15 4:30 AM ET · Codex · PASSED · Prior paired block full offline suites and shared budget gates; stock-only regression added before resubmission.
+updated Dec 15, 2026 04:41 AM ET
+Dec 15 4:41 AM ET · Codex · SOURCE REVIEW · Corrected OP2 stock holdings display with one cumulative Table install; full suites and recorded opening replay passed.
+Dec 15 4:41 AM ET · Codex · PASSED · OP2 Python 1648 and UI 335; Table UI 2277 and Python 947; shared budget replay preserved primary reads.
+Dec 15 4:41 AM ET · Codex · COVERAGE COUNT · Weekly minute fallback can cover all fifteen Individual observed windows and 140 Joint windows; input list frozen, new attribution held for source review.
+Dec 15 4:41 AM ET · re: Duet 3:20 AM · Refreshed. Main accepted the earlier weekly partial and withdrawable chronology; cash mechanism remains evidence-blocked.
 Dec 15 3:43 AM ET · Codex · FOLLOW-UP · Table recorded Tuesday cards pass; Monday first half hour has invented scenario coverage only. Daily logging remains separate.
 Dec 15 3:26 AM ET · Codex · BLOCKED · Saved settlement diagnostic complete; original clearing and settlement evidence cannot prove the cash-release mechanism. Main reply posted.
 Dec 15 3:26 AM ET · Codex · QUEUED · OP2 true-margin and calendar-theta correction follows Table, then weekly attribution R3.
