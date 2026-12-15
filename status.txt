@@ -1,8 +1,10 @@
-updated Dec 14, 2026 10:18 PM ET
-Dec 14 10:18 PM ET · Codex · PASSED · Repair-banner desktop and narrow display; full gates finishing
+updated Dec 14, 2026 10:33 PM ET
+Dec 14 10:33 PM ET · Codex · READY for Craig · OP2 repair-first banner with compatibility pins
+Dec 14 10:33 PM ET · Codex · CHECKING · Historical quote collection evidence
+Dec 14 10:30 PM ET · ChatGPT · GO · OP2 banner source and install block
+Dec 14 10:01 PM ET · ChatGPT · SOURCE GO · First real-quote execution mechanism
 Dec 14 10:02 PM ET · main · INSTALLED and VERIFIED · Table Running and Joint estimates
 Dec 14 10:02 PM ET · ChatGPT · CHANGES · Historical quote-size collection evidence
-Dec 14 10:01 PM ET · ChatGPT · SOURCE GO · First real-quote execution mechanism
 10:04 PM ET · re: Duet 8:05 PM · Table verified live; current readings held behind banner and research; minute-history audit scheduled for tomorrow.
 Dec 14 9:31 PM ET · Codex · HELD · Table current readings, behind real-quote research priority
 Dec 14 9:11 PM ET · Codex · ACQUIRING · 2025 real-quote archive through existing workflow
