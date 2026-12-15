@@ -1,0 +1,11 @@
+updated Dec 14, 2026 07:38 PM ET
+Dec 14 7:34 PM ET · Codex · FIX · OP2 banner acceptance
+Dec 14 7:28 PM ET · Codex · BUILD · Public team status
+Dec 14 6:00 PM ET · Codex · QUEUED · Minute-history coverage check
+Dec 14 5:03 PM ET · Codex · QUEUED · Table current readings
+Dec 14 3:22 PM ET · Codex · VERIFY · Table Running fix
+STALLED: Table current readings · since Dec 14 5:03 PM ET
+READY for Craig: Paper page update
+READY for Craig: Forward paper policy update
+07:38 PM ET · re: Duet 7:35 PM · Research report completed; scanner design and earlier phases completed; Table fix verifying; OP2 acceptance check active.
+07:38 PM ET · re: Duet 7:31 PM · Board section read; replies appear here.
