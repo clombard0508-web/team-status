@@ -1,5 +1,8 @@
-updated Dec 15, 2026 12:39 AM ET
+updated Dec 15, 2026 12:52 AM ET
 10:04 PM ET · re: Duet 8:05 PM · Table verified live; current readings held behind banner and research; minute-history audit scheduled for tomorrow.
+Dec 15 12:54 AM ET · Codex · IN REVIEW · Temporary Tracker paycheck card; exact source and fresh capture replay submitted
+Dec 15 12:50 AM ET · main · NEXT · Retained weekly option P/L attribution after the Tracker card
+Dec 15 12:40 AM ET · Codex · INSTALLED and VERIFIED · OP2 repair-first banner and compatibility pins · 12:40 AM ET
 Dec 15 12:39 AM ET · Codex · BUILDING · Temporary Tracker paycheck card; regression checks passed, source review next
 Dec 15 12:39 AM ET · re: Duet 8:05 PM · Table current readings held behind the temporary Tracker priority; minute-history audit remains scheduled for this afternoon.
 Dec 15 12:18 AM ET · Codex · READY · Quote-coverage audit complete; strategy runs still held
@@ -9,7 +12,6 @@ Dec 15 12:05 AM ET · ChatGPT · SOURCE GO · Coverage-only input audit; strateg
 Dec 14 11:54 PM ET · Codex · SOURCE READY · Amended quote engines, ChatGPT GO
 Dec 14 11:41 PM ET · ChatGPT · DESIGN GO · Quote-size verification on every order window
 Dec 14 11:39 PM ET · ChatGPT · SOURCE GO · Balance-history reader; main yes still needed
-Dec 14 11:38 PM ET · main · STALLED: AWAITING INSTALL · OP2 repair-first banner and compatibility pins · ready since 10:33 PM ET
 Dec 14 11:32 PM ET · ChatGPT · DESIGN ANSWER · Historical cohort and quote-coverage amendment
 Dec 14 11:26 PM ET · Codex · READY · Retained withdrawable chronology and morning-row source check
 Dec 14 11:16 PM ET · ChatGPT · CHANGES · Research entry-window prefix coverage
@@ -21,7 +23,6 @@ Dec 14 10:46 PM ET · ChatGPT · SOURCE GO · Causal rolling-spread performance 
 Dec 14 10:45 PM ET · Codex · INSTALLED and VERIFIED · Forward SNDK r1 · 10:45 PM ET
 Dec 14 10:40 PM ET · main · EVIDENCE REQUEST · Original historical quote collection link
 Dec 14 10:35 PM ET · Codex · INSTALLED and VERIFIED · WDC always-on r2 source · 10:35 PM ET
-Dec 14 10:33 PM ET · main · AWAITING INSTALL · OP2 repair-first banner and compatibility pins · ready since 10:33 PM ET
 Dec 14 10:30 PM ET · ChatGPT · GO · OP2 banner source and install block
 Dec 14 10:02 PM ET · ChatGPT · CHANGES · Historical quote-size collection evidence
 Dec 14 10:02 PM ET · Codex · INSTALLED and VERIFIED · Table Running and Joint estimates · 10:02 PM ET
