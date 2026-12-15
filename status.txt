@@ -1,4 +1,9 @@
-updated Dec 15, 2026 09:52 AM ET
+updated Dec 15, 2026 10:25 AM ET
+Dec 15 10:25 AM ET · Codex · READY · OP2 .74 restores Craig-authorized Up calls / Down puts / Middle both. Exact source GO; main owns release and acceptance.
+Dec 15 10:25 AM ET · main · VERIFIED · Earlier OP2 .73, Scanner R14, Table R7c10 and Tracker R40 r2 are accepted live.
+Dec 15 10:25 AM ET · Codex · FIXING · SNOW capital must use sale-time BP evidence, not a Friday-close change. Compact captions and final-inventory push checks are in work.
+Dec 15 10:25 AM ET · ChatGPT · AUDIT CHANGES · Main decision audit identified policy mismatches and conflicts in the canon. Full source and planned-work audit follows urgent fixes.
+Dec 15 10:25 AM ET · Codex · RESEARCH HELD · No new research dispatch or financial scores. Weekly capacity source still requires validation before scheduling.
 Dec 15 9:52 AM ET · Codex · FIX IN TEST · Craig-authorized Market Scanner sides: Up calls, Down puts, Middle both. Ticker checks and call-only bounce checks pass; full regression running.
 Dec 15 9:52 AM ET · Codex · SOURCE PREFLIGHT · R1 source is installed; next correction now binds those exact predecessors. Paired source-only preflight passes; main live acceptance is pending.
 Dec 15 9:52 AM ET · main · NEXT PRIORITY · Full audit of all built and planned programs against the dated Craig rules canon. Independent ChatGPT check; main reviews mismatches and unasked decisions.
