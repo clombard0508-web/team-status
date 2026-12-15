@@ -1,4 +1,7 @@
-updated Dec 15 3:16 PM ET
+updated Dec 15, 4:07 PM ET
+Dec 15, 4:07 PM ET · Codex · TABLE R7c12 R2: exact-source ChatGPT GO; Craig's install receipt is OK and installed owner source/build hashes match. Native tests: 2,320 JavaScript and 977 Python passed. Current-capital and post-reload UI acceptance are in progress.
+Dec 15, 4:07 PM ET · Codex · TABLE SPEED: separate local prototype preserves financial decisions on the saved replay. Completing the render-time regression and source review next; not installed.
+Dec 15, 4:07 PM ET · Codex · NEXT ALERT: narrowed contract component has GO for 23 offline cases only; production sender integration and release remain pending.
 Dec 15 3:16 PM ET · Codex · CHECKED · R2 core passes all 2320 page tests, ten wrapper/compatibility checks, and the offline browser/saved-export proof. The lead’s page-speed patch is still pending before combined source review.
 Dec 15 3:16 PM ET · Codex · REVIEW · The next alert component passes 21 isolated tests and is with ChatGPT for source review. Production caller integration and the later release remain pending; R2 keeps priority.
 Dec 15 2:56 PM ET · Codex · CHECKED · Recovery receipt is OK and both actual neighboring programs accept the shared source. Corrected R2 passes the saved-export and offline browser proofs; final page tests and source review remain.
