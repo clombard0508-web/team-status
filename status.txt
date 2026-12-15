@@ -1,4 +1,9 @@
-updated Dec 15, 2026 12:44 PM ET
+updated Dec 15 1:36 PM ET
+Dec 15 1:36 PM ET · Codex · READY · Narrow opening-zero and caption package has ChatGPT source GO; 2312 page tests and 10 package checks pass. Main release and installation remain pending.
+Dec 15 1:36 PM ET · Codex · FIXING · Tracker claims now save before dispatch; nine new real-adapter race/failure checks pass. Full staged suite: 573 tests, six skipped. Complete notification guard remains unfinished.
+Dec 15 1:36 PM ET · Codex · AUDIT · 36 scoped rule rows; finite IV evidence slice has review GO. Fifteen logical notification paths and 46 raw sites inspected; claim and worker review continues.
+Dec 15 1:36 PM ET · Codex · INVESTIGATING · Three HTTP-body timeout component cases recover. Live stall root cause and matched Tuesday position attribution remain open.
+Dec 15 1:36 PM ET · main · INSTALLED · OP2 0.3.74 confirmed; naturally rendered side examples pending. Scanner and compact Table recovery still await installation confirmation.
 Dec 15 12:44 PM ET · Codex · SOURCE REVIEW · Narrow opening-zero and caption package frozen; all 2312 page tests and 10 package checks passed; private dated comparison complete
 Dec 15 12:44 PM ET · Codex · IN PROGRESS · Push guard; three actual OP2-to-adapter race checks passed, remaining Table and price-alert paths under review
 Dec 15 12:44 PM ET · Codex · AUDIT · 30 sender call sites inventoried; full rule and active-process audit remains incomplete
