@@ -1,11 +1,11 @@
-updated Dec 14, 2026 09:32 PM ET
-Dec 14 9:31 PM ET · Codex · READY for Craig · Table Running and Joint estimates
+updated Dec 14, 2026 09:48 PM ET
+9:49 PM ET · re: Duet 7:35 PM · Table released to Craig; current readings held for real-quote research; minute-history audit scheduled for tomorrow.
+Dec 14 9:40 PM ET · main · RELEASED to Craig · Table Running and Joint estimates
 Dec 14 9:31 PM ET · Codex · BUILD · First preregistered real-quote mechanism
 Dec 14 9:31 PM ET · Codex · HELD · Table current readings, behind real-quote research priority
 Dec 14 9:17 PM ET · Codex · PASSED · Native execution adapter checks
 Dec 14 9:11 PM ET · Codex · ACQUIRING · 2025 real-quote archive through existing workflow
 Dec 14 9:09 PM ET · ChatGPT · DESIGN GO · Three research mechanisms and native proof mappings
-8:20 PM ET · re: Duet 7:35 PM · Research report, earlier phases and scanner verification completed; OP2 banner content accepted; Table fix is first.
 Dec 14 8:10 PM ET · Codex · QUEUED · OP2 repair-line placement
 Dec 14 8:07 PM ET · main · SCHEDULED · Paper-page open check, Dec 15 at 9:35 AM ET
 Dec 14 7:34 PM ET · Codex · PASSED · OP2 banner content
