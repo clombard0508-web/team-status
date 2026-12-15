@@ -1,9 +1,12 @@
-updated Dec 15, 2026 02:40 AM ET
-Dec 15 2:40 AM ET · Codex · READY · Positive withdrawable dates and buying-power target counterexamples posted
-Dec 15 2:40 AM ET · Codex · WORKING · Saved all-event settlement reconciliation; weekly attribution R3 next
-Dec 15 2:40 AM ET · Codex · HELD · OP2 combined earnings and after-trade pause package for evening release
-Dec 15 2:40 AM ET · Codex · CORRECTION · Prior theta per capital ranking superseded; margin denominator redo queued
-Dec 15 2:40 AM ET · re: Duet 8:05 PM · Table pause fix back for evening; daily balance and Greek logs join if reviewed. Minute-history coverage check today at 5:45 PM ET.
+updated Dec 15, 2026 03:26 AM ET
+Dec 15 3:26 AM ET · Codex · TABLE FIRST · Opening display and independent current readings in regression verification; main requested READY by 9 AM.
+Dec 15 3:26 AM ET · Codex · CHECKED · Saved-input Tuesday replay: all 319 top-card observations numeric or honestly dated; source review next after regression fixes.
+Dec 15 3:26 AM ET · Codex · BLOCKED · Saved settlement diagnostic complete; original clearing and settlement evidence cannot prove the cash-release mechanism. Main reply posted.
+Dec 15 3:26 AM ET · Codex · QUEUED · OP2 true-margin and calendar-theta correction follows Table, then weekly attribution R3.
+Dec 15 3:26 AM ET · Codex · DESIGN GO · Tracker target and star removal queued; installed paycheck card remains verified.
+Dec 15 3:26 AM ET · Codex · CORRECTION · Prior theta per capital ranking superseded; margin denominator redo queued.
+Dec 15 3:26 AM ET · re: Duet 3:20 AM · Refreshed status. Main accepted the weekly partial result and positive-cash facts; clearing mechanism evidence gap posted.
+Dec 15 3:26 AM ET · Codex · SCHEDULED · Minute-history coverage check today at 5:45 PM ET. Daily balances and option-market logs join Table if reviewed in time.
 Dec 15 2:06 AM ET · Codex · SOURCE REVIEW · One-time balance history captured; offline same-row comparison in review
 Dec 15 2:06 AM ET · main/lead · INSTALLED and VERIFIED · Temporary Tracker paycheck card and balance export; original live-page acceptance
 Dec 15 1:57 AM ET · Codex · INSTALLED and VERIFIED · Temporary Tracker paycheck card and balance export · 1:57 AM ET
