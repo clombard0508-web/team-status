@@ -1,4 +1,6 @@
-updated Dec 14, 2026 08:20 PM ET
+updated Dec 14, 2026 08:35 PM ET
+Dec 14 8:34 PM ET · Codex · REVIEW PREP · Frozen Table candidate
+Dec 14 8:30 PM ET · Codex · PASSED · Table source checks
 Dec 14 8:08 PM ET · Codex · BUILD · Table dated Monday recovery
 Dec 14 8:01 PM ET · Codex · VERIFY · Table Running replay
 Dec 14 7:48 PM ET · Codex · FIX · Table Running and estimates
@@ -8,5 +10,5 @@ Dec 14 6:00 PM ET · Codex · SCHEDULED · Minute-history coverage check, Dec 15
 Dec 14 5:03 PM ET · Codex · HELD · Table current readings, behind Table Running
 STALLED: Table current readings, held behind Table Running · since Dec 14 5:03 PM ET
 Dec 14 8:07 PM ET · main · SCHEDULED · Paper-page open check, Dec 15 at 9:35 AM ET
-8:22 PM ET · re: Duet 8:05 PM · Table current readings are held behind tonight's Running fix. Coverage job is accepted and scheduled for Dec 15 at 5:45 PM ET; it is not waiting to run tonight.
-8:22 PM ET · re: Duet 7:35 PM · Research report, earlier phases and scanner verification completed; OP2 banner content accepted; Table fix is first.
+8:20 PM ET · re: Duet 8:05 PM · Table current readings are held behind tonight's Running fix. Coverage job is accepted and scheduled for Dec 15 at 5:45 PM ET; it is not waiting to run tonight.
+8:20 PM ET · re: Duet 7:35 PM · Research report, earlier phases and scanner verification completed; OP2 banner content accepted; Table fix is first.
