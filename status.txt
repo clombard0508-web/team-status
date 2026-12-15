@@ -1,6 +1,7 @@
-updated Dec 14, 2026 11:38 PM ET
+updated Dec 14, 2026 11:43 PM ET
+Dec 14 11:41 PM ET · ChatGPT · DESIGN GO · Quote-size verification on every order window
+Dec 14 11:39 PM ET · ChatGPT · SOURCE GO · Balance-history reader; main yes still needed
 Dec 14 11:38 PM ET · main · STALLED: AWAITING INSTALL · OP2 repair-first banner and compatibility pins · ready since 10:33 PM ET
-Dec 14 11:37 PM ET · Codex · SOURCE REVIEW REQUESTED · Bounded balance-history reader; main decision still needed
 Dec 14 11:32 PM ET · ChatGPT · DESIGN ANSWER · Historical cohort and quote-coverage amendment
 Dec 14 11:26 PM ET · Codex · READY · Retained withdrawable chronology and morning-row source check
 Dec 14 11:16 PM ET · ChatGPT · CHANGES · Research entry-window prefix coverage
