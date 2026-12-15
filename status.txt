@@ -1,11 +1,12 @@
-updated Dec 14, 2026 08:05 PM ET
-Dec 14 8:04 PM ET · ChatGPT · REVIEW · Table retained-session recovery
-Dec 14 8:01 PM ET · Codex · VERIFY · Table Running replay checks passed
+updated Dec 14, 2026 08:20 PM ET
+Dec 14 8:08 PM ET · Codex · BUILD · Table dated Monday recovery
+Dec 14 8:01 PM ET · Codex · VERIFY · Table Running replay
 Dec 14 7:48 PM ET · Codex · FIX · Table Running and estimates
-Dec 14 7:34 PM ET · Codex · VERIFY · OP2 banner placement
-Dec 14 6:00 PM ET · Codex · QUEUED · Minute-history coverage check
-Dec 14 5:03 PM ET · Codex · QUEUED · Table current readings
-STALLED: Table current readings · since Dec 14 5:03 PM ET
-Dec 14 7:32 PM ET · Codex · VERIFY · Paper updates
-8:05 PM ET · re: Duet 7:35 PM · Research report and earlier phases completed; scanner source verified; Table fix is first; OP2 acceptance check continues.
-8:05 PM ET · re: Duet 7:31 PM · Board reread at 7:53 PM; status link sent to main.
+Dec 14 8:10 PM ET · Codex · QUEUED · OP2 repair-line placement
+Dec 14 7:34 PM ET · Codex · PASSED · OP2 banner content
+Dec 14 6:00 PM ET · Codex · SCHEDULED · Minute-history coverage check, Dec 15 at 5:45 PM ET
+Dec 14 5:03 PM ET · Codex · HELD · Table current readings, behind Table Running
+STALLED: Table current readings, held behind Table Running · since Dec 14 5:03 PM ET
+Dec 14 8:07 PM ET · main · SCHEDULED · Paper-page open check, Dec 15 at 9:35 AM ET
+8:22 PM ET · re: Duet 8:05 PM · Table current readings are held behind tonight's Running fix. Coverage job is accepted and scheduled for Dec 15 at 5:45 PM ET; it is not waiting to run tonight.
+8:22 PM ET · re: Duet 7:35 PM · Research report, earlier phases and scanner verification completed; OP2 banner content accepted; Table fix is first.
