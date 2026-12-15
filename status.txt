@@ -1,8 +1,6 @@
-updated Dec 15, 2026 04:08 AM ET
-Dec 15 4:08 AM ET · Codex · WORKING · Single Table install in the paired OP2 and Scanner block; earlier Table READY remains a reviewed fallback, cumulative source review next.
-Dec 15 4:08 AM ET · Codex · PASSED · OP2 full Python 1646, UI 332, owner block 25; retained 12 of 12 anchors keep. Final transport-denial and cumulative Table gates running.
-Dec 15 4:08 AM ET · Codex · HELD BY CODEX · Earlier Table install line replaced while its cumulative paired revision is verified; no owner stall raised.
-Dec 15 4:08 AM ET · Codex · NEXT · Weekly attribution R3 after the paired block; Tracker target removal already has design agreement.
+updated Dec 15, 2026 04:30 AM ET
+Dec 15 4:30 AM ET · Codex · FIXING REVIEW · OP2 observed stock quantity and direction; new paired revision preserves the reviewed Table first-read work.
+Dec 15 4:30 AM ET · Codex · PASSED · Prior paired block full offline suites and shared budget gates; stock-only regression added before resubmission.
 Dec 15 3:43 AM ET · Codex · FOLLOW-UP · Table recorded Tuesday cards pass; Monday first half hour has invented scenario coverage only. Daily logging remains separate.
 Dec 15 3:26 AM ET · Codex · BLOCKED · Saved settlement diagnostic complete; original clearing and settlement evidence cannot prove the cash-release mechanism. Main reply posted.
 Dec 15 3:26 AM ET · Codex · QUEUED · OP2 true-margin and calendar-theta correction follows Table, then weekly attribution R3.
