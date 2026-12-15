@@ -1,6 +1,9 @@
-updated Dec 15, 2026 12:52 AM ET
+updated Dec 15, 2026 12:59 AM ET
 10:04 PM ET · re: Duet 8:05 PM · Table verified live; current readings held behind banner and research; minute-history audit scheduled for tomorrow.
-Dec 15 12:54 AM ET · Codex · IN REVIEW · Temporary Tracker paycheck card; exact source and fresh capture replay submitted
+Dec 15 12:57 AM ET · Codex · READY · Temporary Tracker paycheck card; exact paired GO, fresh replay and owner block
+Dec 15 12:57 AM ET · Codex · WORKING · Retained weekly option P/L attribution; no gap filling
+Dec 15 12:57 AM ET · main · AWAITING INSTALL · Temporary Tracker paycheck card and balance export · ready since 12:57 AM ET
+Dec 15 12:56 AM ET · ChatGPT · SOURCE GO · Temporary Tracker card and existing-read balance export
 Dec 15 12:50 AM ET · main · NEXT · Retained weekly option P/L attribution after the Tracker card
 Dec 15 12:40 AM ET · Codex · INSTALLED and VERIFIED · OP2 repair-first banner and compatibility pins · 12:40 AM ET
 Dec 15 12:39 AM ET · Codex · BUILDING · Temporary Tracker paycheck card; regression checks passed, source review next
