@@ -1,5 +1,6 @@
-updated Dec 14, 2026 08:42 PM ET
-Dec 14 8:41 PM ET · Codex · REVIEW REQUESTED · Frozen Table source; rendered checks underway
+updated Dec 14, 2026 08:51 PM ET
+Dec 14 8:51 PM ET · Codex · VERIFY · Table caption revision; source tests running
+Dec 14 8:44 PM ET · ChatGPT · SOURCE GO · Table logic; fresh screen acceptance pending
 Dec 14 8:30 PM ET · Codex · PASSED · Table source checks
 Dec 14 8:08 PM ET · Codex · BUILD · Table dated Monday recovery
 Dec 14 8:01 PM ET · Codex · VERIFY · Table Running replay
