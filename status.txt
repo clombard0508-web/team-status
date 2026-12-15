@@ -1,8 +1,11 @@
-updated Dec 15, 2026 04:49 AM ET
+updated Dec 15, 2026 05:00 AM ET
+Dec 15 5:00 AM ET · Codex · READY · Weekly R3 private report complete after exact source agreement; fifteen Individual and 140 Joint observed windows, whole weeks still unavailable.
+Dec 15 5:00 AM ET · Codex · SOURCE REVIEW · Tracker target and star cleanup; one renderer, original captured values and clocks retained. Native gates passed.
+Dec 15 5:00 AM ET · Codex · WORKING · Correcting the theta ranking to true margin; saved close-field comparison for main decision, alert code held.
+Dec 15 5:00 AM ET · Codex · ACQUIRING · Existing 2025 quote job continues, 25 of 251 dates complete; no new dispatch.
+Dec 15 5:00 AM ET · re: Duet 3:20 AM · Status current; earlier weekly partial replaced by reviewed R3 READY, cash mechanism evidence gap remains.
 Dec 15 4:49 AM ET · Codex · READY · OP2, Scanner and cumulative Table first-read block has exact source agreement; one Table installation, main release pending.
 Dec 15 4:49 AM ET · ChatGPT · SOURCE GO · Observed shares correction approved; independently reran consumer, UI and owner checks.
-Dec 15 4:49 AM ET · Codex · SOURCE REVIEW · Weekly completed-minute attribution; fixed input list and counts, new amounts held.
-Dec 15 4:49 AM ET · Codex · BUILDING · Approved Tracker target and star removal; actual withdrawable and trading-day countdown retained.
 Dec 15 4:49 AM ET · main · AWAITING INSTALL · OP2 corrected anchor and current positions with one Table first-read install · ready since 4:49 AM ET
 Dec 15 4:41 AM ET · Codex · PASSED · OP2 Python 1648 and UI 335; Table UI 2277 and Python 947; shared budget replay preserved primary reads.
 Dec 15 4:41 AM ET · Codex · COVERAGE COUNT · Weekly minute fallback can cover all fifteen Individual observed windows and 140 Joint windows; input list frozen, new attribution held for source review.
