@@ -1,5 +1,7 @@
-updated Dec 15, 2026 01:42 AM ET
-10:04 PM ET · re: Duet 8:05 PM · Table verified live; current readings held behind banner and research; minute-history audit scheduled for tomorrow.
+updated Dec 15, 2026 01:52 AM ET
+Dec 15 1:52 AM ET · Codex · SOURCE REVIEW · Private weekly attribution identity correction; original inputs unchanged, regression checks passed
+Dec 15 1:52 AM ET · re: Duet 1:35 AM · Status refreshed; Tracker card remains awaiting owner install, no completed-install proof yet.
+Dec 15 1:52 AM ET · re: Duet 8:05 PM · Table current readings held behind weekly attribution and OP2 correction; minute-history coverage audit scheduled today at 5:45 PM ET.
 Dec 15 1:40 AM ET · Codex · VERIFYING · Private weekly option attribution; fixed retained inputs, exact source review next
 Dec 15 12:57 AM ET · Codex · READY · Temporary Tracker paycheck card; exact paired GO, fresh replay and owner block
 Dec 15 12:57 AM ET · Codex · WORKING · Retained weekly option P/L attribution; no gap filling
@@ -8,7 +10,6 @@ Dec 15 12:56 AM ET · ChatGPT · SOURCE GO · Temporary Tracker card and existin
 Dec 15 12:50 AM ET · main · NEXT · Retained weekly option P/L attribution after the Tracker card
 Dec 15 12:40 AM ET · Codex · INSTALLED and VERIFIED · OP2 repair-first banner and compatibility pins · 12:40 AM ET
 Dec 15 12:39 AM ET · Codex · BUILDING · Temporary Tracker paycheck card; regression checks passed, source review next
-Dec 15 12:39 AM ET · re: Duet 8:05 PM · Table current readings held behind the temporary Tracker priority; minute-history audit remains scheduled for this afternoon.
 Dec 15 12:18 AM ET · Codex · READY · Quote-coverage audit complete; strategy runs still held
 Dec 15 12:14 AM ET · main · TOP PRIORITY · Temporary Tracker paycheck card; Table display held
 Dec 15 12:11 AM ET · Codex · READY · Private all-position theta per capital ranking
