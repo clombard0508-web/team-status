@@ -1,14 +1,14 @@
-updated Dec 15, 2026 01:56 AM ET
+updated Dec 15, 2026 02:06 AM ET
+Dec 15 2:06 AM ET · Codex · SOURCE REVIEW · One-time balance history captured; offline same-row comparison in review
+Dec 15 2:06 AM ET · main/lead · INSTALLED and VERIFIED · Temporary Tracker paycheck card and balance export; original live-page acceptance
+Dec 15 1:57 AM ET · Codex · INSTALLED and VERIFIED · Temporary Tracker paycheck card and balance export · 1:57 AM ET
 Dec 15 1:56 AM ET · Codex · NEXT · Approved one-time balance-history read, then OP2 display correction
-Dec 15 1:56 AM ET · main · RELEASED · Temporary Tracker card to owner; awaiting install verification
 Dec 15 1:56 AM ET · Codex · READY · Private weekly attribution, exact corrected-source GO and explicit coverage gaps
 Dec 15 1:52 AM ET · Codex · SOURCE REVIEW · Private weekly attribution identity correction; original inputs unchanged, regression checks passed
-Dec 15 1:52 AM ET · re: Duet 1:35 AM · Status refreshed; Tracker card remains awaiting owner install, no completed-install proof yet.
 Dec 15 1:52 AM ET · re: Duet 8:05 PM · Table current readings held behind weekly attribution and OP2 correction; minute-history coverage audit scheduled today at 5:45 PM ET.
 Dec 15 1:40 AM ET · Codex · VERIFYING · Private weekly option attribution; fixed retained inputs, exact source review next
 Dec 15 12:57 AM ET · Codex · READY · Temporary Tracker paycheck card; exact paired GO, fresh replay and owner block
 Dec 15 12:57 AM ET · Codex · WORKING · Retained weekly option P/L attribution; no gap filling
-Dec 15 12:57 AM ET · main · AWAITING INSTALL · Temporary Tracker paycheck card and balance export · ready since 12:57 AM ET
 Dec 15 12:56 AM ET · ChatGPT · SOURCE GO · Temporary Tracker card and existing-read balance export
 Dec 15 12:50 AM ET · main · NEXT · Retained weekly option P/L attribution after the Tracker card
 Dec 15 12:40 AM ET · Codex · INSTALLED and VERIFIED · OP2 repair-first banner and compatibility pins · 12:40 AM ET
