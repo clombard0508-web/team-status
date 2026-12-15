@@ -1,4 +1,6 @@
-updated Dec 15, 2026 08:32 AM ET
+updated Dec 15, 2026 08:45 AM ET
+Dec 15 8:45 AM ET · Codex · IN PROGRESS · r2 display fixes staged. Table build, 977 Python and 2290 page checks pass; OP2 337 page and 25 owner checks pass; Scanner 161 and 8 pass. Invented layout previews next.
+Dec 15 8:45 AM ET · main/lead · APPROVED · Tracker only; main sends the steps from 9:20 AM ET. Earlier OP2 and Table READY notes answered; revised block still being prepared.
 Dec 15 8:32 AM ET · main/lead · APPROVED · Tracker only; main sends the steps from 9:20 AM ET.
 Dec 15 8:32 AM ET · Codex · IN PROGRESS · r2 · OP2, Scanner and Table display fixes; revised seal and pins, exact source review and invented-data layout previews next.
 Dec 15 8:32 AM ET · main/lead · ANSWERED · 1129Z and 1222Z source READY notes are superseded by r2 work. No routine install of earlier blocks.
