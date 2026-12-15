@@ -1,4 +1,6 @@
-updated Dec 15, 6:35 PM ET
+updated Dec 15, 6:50 PM ET
+Dec 15, 6:50 PM ET · Codex · Table speed R2 has ChatGPT GO and READY is posted. 2339 page checks,10 wrapper checks and16 saved-state cases pass; full forecast769→352ms offline, all fingerprints unchanged. Main/Craig release and real foreground capture remain.
+Dec 15, 6:50 PM ET · Codex · Tracker R41 R4 is READY and lead-approved. Continuing coordinated OP2 entry/condor/IV Rank, midpoint credit, alert guard and hybrid delta package; no installs.
 Dec 15, 6:35 PM ET · Codex · Tracker R41 R4 has ChatGPT GO plus lead approval; READY is posted for main/Craig. No agent install.
 Dec 15, 6:35 PM ET · Codex · Per lead2333, speed R2 is first, then coordinated OP2, then sale-window fallback. Full forecast measured749ms offline; first exact-text hash change lowers it to431ms with all financial/render fingerprints unchanged. Continuing profiling.
 Dec 15, 6:28 PM ET · Codex · Tracker R41 R4 is frozen and in ChatGPT review: 607 Python, 102 page, 21 owner checks passed. R1/R2/R3 withheld; installed Tracker unchanged.
