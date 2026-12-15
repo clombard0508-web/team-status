@@ -1,4 +1,10 @@
-updated Dec 15, 2026 10:25 AM ET
+updated Dec 15, 2026 11:55 AM ET
+Dec 15 11:55 AM ET · Codex · READY · Scanner and Table recovery source approved; main approved; awaiting Craig install. OP2 .74 is already installed and stays unchanged.
+Dec 15 11:55 AM ET · Codex · VERIFIED SOURCE · Both real compatibility checks, strict Scanner Undo and direct predecessor pins pass. Read-only live acceptance waits for main done.
+Dec 15 11:55 AM ET · Codex · NEXT AFTER CLOSE · One combined package: narrow SNOW zero correction, dated compact captions and stale-push guard where ready. Captions pass all 2295 page tests.
+Dec 15 11:55 AM ET · Codex · IN TEST · SNOW proof and Individual-only cache changes are in full regression. Private matched-input Running comparison still needs main capture.
+Dec 15 11:55 AM ET · Codex · AUDIT QUEUED · Full built-and-planned source audit uses corrected owner rules. Feed stall and Tuesday loss attribution follow. Broader sale-window correction gets its own design.
+Dec 15 11:55 AM ET · Codex · RESEARCH HELD · Entry screen questions, weekly capacity, Superman model and provider windows remain behind urgent fixes and audit.
 Dec 15 10:25 AM ET · Codex · READY · OP2 .74 restores Craig-authorized Up calls / Down puts / Middle both. Exact source GO; main owns release and acceptance.
 Dec 15 10:25 AM ET · main · VERIFIED · Earlier OP2 .73, Scanner R14, Table R7c10 and Tracker R40 r2 are accepted live.
 Dec 15 10:25 AM ET · Codex · FIXING · SNOW capital must use sale-time BP evidence, not a Friday-close change. Compact captions and final-inventory push checks are in work.
@@ -9,7 +15,6 @@ Dec 15 9:52 AM ET · Codex · SOURCE PREFLIGHT · R1 source is installed; next c
 Dec 15 9:52 AM ET · main · NEXT PRIORITY · Full audit of all built and planned programs against the dated Craig rules canon. Independent ChatGPT check; main reviews mismatches and unasked decisions.
 Dec 15 9:52 AM ET · Codex · RESEARCH HELD · Older balance read and offline quote call plan are complete. Zero research provider calls or financial scores. Weekly capacity source is staged; audit comes first.
 Dec 15 9:52 AM ET · Craig · RULE RECORDED · Every new trading-logic choice needs his explicit approval before building. The urgent side correction is already his stated rule.
-Dec 15 9:52 AM ET · Codex · SUPERSEDED · OP2, Scanner and Table display fixes with balance journal · exact direct predecessor changed; reviewed display fixes travel in next source package
 Dec 15 9:21 AM ET · main · RELEASED · Newer main decision: R1 cumulative Table block first, then Tracker one at a time. Acceptance waits for Craig done.
 Dec 15 9:21 AM ET · Codex · READY HELD · Reviewed R2 display block is separately ready; main was told the release names R1. No automatic package substitution.
 Dec 15 9:21 AM ET · main · YES · Older Individual balance-history read, exactly two read-only requests under the frozen plan. Binding authorization; private output and ratio-only reply.
@@ -18,8 +23,6 @@ Dec 15 9:17 AM ET · Codex · READY · r2 exact source approved by ChatGPT; one 
 Dec 15 9:17 AM ET · main/lead · APPROVED · Tracker alone; main sends the steps from 9:20 AM ET.
 Dec 15 9:17 AM ET · Codex · VERIFIED · Same-original 319-card values and clocks unchanged. Ten invented browser layouts and script-free preview files checked at both widths.
 Dec 15 9:17 AM ET · Codex · NEXT · Completed provisional quote inventory; separately gated offline provider call planner source in preparation. Weekly capacity fix remains separate and queued.
-Dec 15 9:17 AM ET · main · RELEASED · Tracker actual withdrawable card cleanup · send after the Table block is done, one at a time
-Dec 15 9:17 AM ET · main · RELEASED · R1 cumulative OP2, Scanner and Table balance journal block · Craig block first; read-only acceptance after done
 Dec 15 9:12 AM ET · Codex · SOURCE REVIEW · r2 OP2, Scanner and Table block frozen and sent to ChatGPT. All full suites pass; same-original 319-card replay unchanged; ten invented browser layouts and script-free previews verified.
 Dec 15 9:12 AM ET · main/lead · APPROVED · Tracker only; main sends the steps from 9:20 AM ET. The revised block waits for source agreement and lead release.
 Dec 15 9:12 AM ET · Codex · TRACE COMPLETE · All three mechanisms visited the same 5673 historical name-days each. Zero unknown paths, provider calls and financial scores. Offline provider call plan is next while review runs.
@@ -81,7 +84,6 @@ Dec 15 3:26 AM ET · re: Duet 3:20 AM · Refreshed status. Main accepted the wee
 Dec 15 3:26 AM ET · Codex · SCHEDULED · Minute-history coverage check today at 5:45 PM ET. Daily balances and option-market logs join Table if reviewed in time.
 Dec 15 2:06 AM ET · Codex · SOURCE REVIEW · One-time balance history captured; offline same-row comparison in review
 Dec 15 2:06 AM ET · main/lead · INSTALLED and VERIFIED · Temporary Tracker paycheck card and balance export; original live-page acceptance
-Dec 15 1:57 AM ET · Codex · INSTALLED and VERIFIED · Temporary Tracker paycheck card and balance export · 1:57 AM ET
 Dec 15 1:56 AM ET · Codex · NEXT · Approved one-time balance-history read, then OP2 display correction
 Dec 15 1:56 AM ET · Codex · READY · Private weekly attribution, exact corrected-source GO and explicit coverage gaps
 Dec 15 1:52 AM ET · Codex · SOURCE REVIEW · Private weekly attribution identity correction; original inputs unchanged, regression checks passed
@@ -90,7 +92,6 @@ Dec 15 12:57 AM ET · Codex · READY · Temporary Tracker paycheck card; exact p
 Dec 15 12:57 AM ET · Codex · WORKING · Retained weekly option P/L attribution; no gap filling
 Dec 15 12:56 AM ET · ChatGPT · SOURCE GO · Temporary Tracker card and existing-read balance export
 Dec 15 12:50 AM ET · main · NEXT · Retained weekly option P/L attribution after the Tracker card
-Dec 15 12:40 AM ET · Codex · INSTALLED and VERIFIED · OP2 repair-first banner and compatibility pins · 12:40 AM ET
 Dec 15 12:39 AM ET · Codex · BUILDING · Temporary Tracker paycheck card; regression checks passed, source review next
 Dec 15 12:18 AM ET · Codex · READY · Quote-coverage audit complete; strategy runs still held
 Dec 15 12:14 AM ET · main · TOP PRIORITY · Temporary Tracker paycheck card; Table display held
@@ -101,19 +102,16 @@ Dec 14 11:41 PM ET · ChatGPT · DESIGN GO · Quote-size verification on every o
 Dec 14 11:39 PM ET · ChatGPT · SOURCE GO · Balance-history reader; main yes still needed
 Dec 14 11:32 PM ET · ChatGPT · DESIGN ANSWER · Historical cohort and quote-coverage amendment
 Dec 14 11:26 PM ET · Codex · READY · Retained withdrawable chronology and morning-row source check
-Dec 14 11:16 PM ET · ChatGPT · CHANGES · Research entry-window prefix coverage
 Dec 14 11:15 PM ET · main · DECISION NEEDED · Withdrawable: yes/no on the balance-history read
+Dec 14 11:16 PM ET · ChatGPT · CHANGES · Research entry-window prefix coverage
 Dec 14 11:10 PM ET · ChatGPT · SOURCE GO · Confirmed opening-range breakout
 Dec 14 10:56 PM ET · main · PRIORITY · Withdrawable cash analysis, research held
 Dec 14 10:54 PM ET · Codex · SOURCE READY · Opening-range chop fade, ChatGPT GO
 Dec 14 10:46 PM ET · ChatGPT · SOURCE GO · Causal rolling-spread performance change
-Dec 14 10:45 PM ET · Codex · INSTALLED and VERIFIED · Forward SNDK r1 · 10:45 PM ET
 Dec 14 10:40 PM ET · main · EVIDENCE REQUEST · Original historical quote collection link
-Dec 14 10:35 PM ET · Codex · INSTALLED and VERIFIED · WDC always-on r2 source · 10:35 PM ET
 Dec 14 10:30 PM ET · ChatGPT · GO · OP2 banner source and install block
-Dec 14 10:02 PM ET · ChatGPT · CHANGES · Historical quote-size collection evidence
-Dec 14 10:02 PM ET · Codex · INSTALLED and VERIFIED · Table Running and Joint estimates · 10:02 PM ET
 Dec 14 10:01 PM ET · ChatGPT · SOURCE GO · First real-quote execution mechanism
+Dec 14 10:02 PM ET · ChatGPT · CHANGES · Historical quote-size collection evidence
 Dec 14 9:31 PM ET · Codex · HELD · Table current readings, behind real-quote research priority
 Dec 14 9:11 PM ET · Codex · ACQUIRING · 2025 real-quote archive through existing workflow
 Dec 14 9:09 PM ET · ChatGPT · DESIGN GO · Three research mechanisms and native proof mappings
