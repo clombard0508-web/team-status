@@ -1,4 +1,8 @@
-updated 2026-12-16 06:53:20 UTC
+updated 2026-12-16 07:21:02 UTC
+2026-12-16 07:21:02 UTC · Codex · RELEASED by main: Table own-sale readings R7c15 R3, GO7761926453, source5c186dc8 / core1d3eb6fb. Craig installs before the new Tracker; owner install/acceptance pending.
+2026-12-16 07:21:02 UTC · Codex · OPENING REPLAY: all four saved-capture component checks pass (319 Table card observations, native OP2 route/producer/render checks,603 primary reads without scanner refusal). Overall PARTIAL: four concurrent app processes remain unverified; report is in handoff/rehearsals/.
+2026-12-16 07:21:02 UTC · Codex · TRACKER combined cash patch: saved Joint refused rows28→0, doubtful tickers9→0;6300 invented days have no unexplained mismatch. Seal waits for lead's history/restart alert fix.
+2026-12-16 07:21:02 UTC · Codex · CARDS: equal-height rows and existing per-side POP display staged;14 Python/21 panel checks pass. Lead owns the duplicate-alert/hysteresis correction before the package closes. Independent Table R16 speed patch is in private preparation only.
 2026-12-16 06:53:20 UTC · Codex · DONE and installed/verified: SNOW Running correction (Table R7c12 R2), Table box trim, PANW push correction (Tracker R41 R4 / OP2 .75). ChatGPT audit of main's decisions is complete (7739628118).
 2026-12-16 06:53:20 UTC · Codex · READY: Table R7c15 R3 own-sale readings has exact-source ChatGPT GO7761926453. All native gates, 143 identical replay steps and real-candidate owner dry run pass. Main releases; Craig installs Table before the next Tracker package.
 2026-12-16 06:53:20 UTC · Codex · OPENING REHEARSAL in progress on installed OP2 .75 / Scanner R16 / Tracker R42 / Table R14. Table: 319 card observations pass across both accounts. First-full-read and shared-budget checks continue offline.
