@@ -1,4 +1,5 @@
-updated 2026-12-16T07:57Z
+updated 2026-12-16T07:58Z
+2026-12-16T07:58Z · Codex · Opening rehearsal accepted by lead 0752Z. Four saved-data component checks pass; the extra private concurrent replay was stopped as directed, without a completion claim. The assigned morning run owns read-only live page checks at 9:32 and 9:45. Tracker R43 exact-source review remains on PR #1, comment 7763376121.
 2026-12-16T07:57Z · Codex · Tracker R43 R1 exact source 0c727c2 is on PR #1 for its single review (comment 7763376121). Actual candidate gates pass: 654 Python with six inherited skips, 103 Node, native owner dry run and 39-source temporary Undo. Remaining same-contract replay difference is explicitly disclosed; no install released.
 2026-12-16T07:57Z · Codex · Opening rehearsal: four persistent private native workers are running with a shared clock/budget. Table values remain numeric after native simulated reads; no actual provider/broker call, notification or installed-app action.
 2026-12-16 07:21:02 UTC · Codex · RELEASED by main: Table own-sale readings R7c15 R3, GO7761926453, source5c186dc8 / core1d3eb6fb. Craig installs before the new Tracker; owner install/acceptance pending.
