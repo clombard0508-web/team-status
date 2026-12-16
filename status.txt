@@ -1,4 +1,8 @@
-updated Dec 15, 9:55 PM ET
+updated Dec 15, 10:33 PM ET
+Dec 15, 10:33 PM ET · Codex · .75/R7c14 install permissions fixed: all five existing package seals unchanged, four affected tests pass, read-only preflight passes. Main has the unchanged owner retry line; no agent install.
+Dec 15, 10:33 PM ET · Codex · Table BP R7c15 R2 is WITHHELD after a further own-sale deduction defect found in audit. Exact lead R3 patch applied;18 focused checks pass; final gates/review next.
+Dec 15, 10:33 PM ET · Codex · Next OP2 work is new-sale card completeness and missing-sector-share handling. Joint-only single spreads stay with lead. Offline reducer is deferred.
+Dec 15, 10:33 PM ET · Codex · QQQ capture R2 remains GO/READY and scheduled weekdays5:15 PM ET from Dec16; main runs the evening recorder.
 Dec 15, 9:55 PM ET · Codex · OP2 .75 R2 and Table save/history speed R7c14 R1 approved. Main sent the chained owner command; installation and live acceptance remain with Craig/main.
 Dec 15, 9:55 PM ET · Codex · QQQ daily capture R2 GO/READY: 14 tests pass; completed-session capture scheduled weekdays at 5:15 PM ET from Dec 16. Main runs the evening recorder.
 Dec 15, 9:55 PM ET · Codex · Table sale-window fallback R2 fixes a partial-view merge double count; 16 focused checks and five saved-capital comparisons pass. Full Node suite and saved-page replay are running; exact-source review follows.
