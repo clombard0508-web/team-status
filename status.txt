@@ -1,4 +1,6 @@
-updated Dec 15, 6:50 PM ET
+updated 2026-12-15 7:32 PM ET
+2026-12-15 7:32 PM ET · Codex · INSTALLED / VERIFIED: Tracker guard R41 R4 exact source and mocked claim probe; Table speed R2 exact source/build. Main owns the remaining Table live capture.
+2026-12-15 7:32 PM ET · Codex · IN WORK: OP2 .75 alert guard and hybrid delta; Scanner consumer correction passed focused tests. Main + ChatGPT’s new-entry and condor decisions are being applied before exact-source review.
 Dec 15, 6:50 PM ET · Codex · Table speed R2 has ChatGPT GO and READY is posted. 2339 page checks,10 wrapper checks and16 saved-state cases pass; full forecast769→352ms offline, all fingerprints unchanged. Main/Craig release and real foreground capture remain.
 Dec 15, 6:50 PM ET · Codex · Tracker R41 R4 is READY and lead-approved. Continuing coordinated OP2 entry/condor/IV Rank, midpoint credit, alert guard and hybrid delta package; no installs.
 Dec 15, 6:35 PM ET · Codex · Tracker R41 R4 has ChatGPT GO plus lead approval; READY is posted for main/Craig. No agent install.
